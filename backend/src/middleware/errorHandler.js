@@ -32,10 +32,4 @@ const errorHandler = (error) => {
   }
 };
 
-const getCookie = async (req, res, next) => {
-  axios.get(`https://api.mocki.io/v2/m7cw5k4n`).then(
-    res => errorHandler(res.data.cookie)
-  )
-};
-
-module.exports = { getCookie, notFound };
+module.exports = { notFound };

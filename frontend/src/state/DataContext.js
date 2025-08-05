@@ -4,11 +4,19 @@ const DataContext = createContext();
 
 export function DataProvider({ children }) {
   const [items, setItems] = useState([]);
-
   const fetchItems = useCallback(async () => {
-    const res = await fetch('http://localhost:3001/api/items?limit=500'); // Intentional bug: backend ignores limit
+    const abortController = new AbortController();
+    const url = new URL(`http://${window.location.hostname}:3001/api/items`);
+    url.search = new URLSearchParams({
+        limit: 500,
+    }).toString();
+
+    const res = await fetch(url, {
+        signal: abortController.signal,
+    });
     const json = await res.json();
     setItems(json);
+    return () => abortController.abort();
   }, []);
 
   return (

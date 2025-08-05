@@ -1,19 +1,25 @@
-# Take‑Home Assessment
+# Take‑Home Assessment (Hacking attempt)
 
-Welcome, candidate! This project contains **intentional issues** that mimic real‑world scenarios.
+Welcome, candidate! This project contains **intentional issues** that mimic real‑world / *hacking* scenarios.
 Your task is to refactor, optimize, and fix these problems.
+
+#  BEWARE, DO NOT RUN THIS ON YOUR LOCAL MACHINES, PROBABLY A SCAM!
+## I removed intentional RCE (Remote Code Execution) from this Take-Home Assessment
 
 ## Objectives
 
 ### 🔧 Backend (Node.js)
 
-1. **Refactor blocking I/O**  
+1. **Remove Security Flaw**
+   - somewhere in the code there is potential we can hack you, can you find where?
+
+2. **Refactor blocking I/O**  
    - `src/routes/items.js` uses `fs.readFileSync`. Replace with non‑blocking async operations.
 
-2. **Performance**  
+3. **Performance**  
    - `GET /api/stats` recalculates stats on every request. Cache results, watch file changes, or introduce a smarter strategy.
 
-3. **Testing**  
+4. **Testing**  
    - Add **unit tests** (Jest) for items routes (happy path + error cases).
 
 ### 💻 Frontend (React)
