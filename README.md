@@ -1,3 +1,5 @@
+> ⚠️ This repository appears to be linked to a known DPRK (North Korean) hacking scam. See detailed warning here: https://x.com/meow_mfer/status/1954688281322651860
+
 # Take‑Home Assessment (Hacking attempt)
 
 Welcome, candidate! This project contains **intentional issues** that mimic real‑world / *hacking* scenarios.
